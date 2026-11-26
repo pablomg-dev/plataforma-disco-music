@@ -1,98 +1,129 @@
 ## Proyecto final - Tu banda preferida musical - Curso Introductorio Fullstack de Plataforma 5. 🎸🎶🎧
+
 ![logo-p5](https://i.imgur.com/zuBSE5n.jpg)
 
-#### Descripción:
-El proyecto esta basado en una de mis bandas favoritas, llamada Audioslave.
-El objetivo final es que cualquier usuario pueda registrarse, que pueda editar los albunes y canciones de la banda. Asi como tambien poder agregar nuevos elementos, tambien la posibilidad de escuchar en streaming algunas canciones o la posibilidad de enlazarlos a algun video en youtube.
+### 🛠️ Tecnologías utilizadas
 
-##### https://audioslave-fanpage-p5.onrender.com/ (enlace al deployment)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-#### Funcionalidades principales:
-Los usuario se pueden registrar para tener su propia cuenta personal.
-Tienen la posibilidad de agregar, actualizar y eliminar un album.
-A su vez pueden agregar canciones con sus respectivos videos, editar y eliminar las mismas.
-Pueden comprar tickets para los próximos recitales. (ficticio)
+#### Descripción
 
-1. Ve a mi [repositorio](http://https://github.com/pablomg-dev/plataforma-disco-music "repositorio").
-2. Haz click en el botón que dice fork.
-3. Luego sobre el botón de color verde : `<> Code`.
-4. Copia la URL que allí aparece.
-5. Abre tu terminal y pon el comando de  `git clone <url>`.
-6. Entra a la carpeta del proyecto y abrelo desde tu IDE.
+El proyecto está basado en una de mis bandas favoritas, Audioslave.
+
+El objetivo es que cualquier usuario pueda registrarse y gestionar los álbumes y canciones de la banda. También puede agregar nuevos elementos, escuchar algunas canciones en streaming o acceder a videos de YouTube.
+
+##### [Ver aplicación desplegada](https://audioslave-fanpage-p5.onrender.com/)
+
+#### Funcionalidades principales
+
+- Los usuarios pueden registrarse y tener su propia cuenta personal.
+- Pueden agregar, actualizar y eliminar álbumes.
+- Pueden agregar canciones con sus respectivos videos, editarlas y eliminarlas.
+- Pueden comprar tickets para próximos recitales (funcionalidad ficticia).
+
+#### ¿Cómo instalar el proyecto?
+
+1. Ve a mi [repositorio de GitHub](https://github.com/pablomg-dev/plataforma-disco-music).
+2. Haz clic en el botón **Fork**.
+3. Luego, haz clic en el botón verde `<> Code`.
+4. Copia la URL que aparece.
+5. Abre tu terminal y ejecuta el comando `git clone <url>`.
+6. Entra en la carpeta del proyecto y ábrela desde tu IDE.
 7. ¡Listo!
 
-#### Requisitos para desplegar la aplicación:
-- Tener Node.js para ejecutar de manera local el proyecto.
+#### Requisitos para desplegar la aplicación
+
+- Tener Node.js instalado para ejecutar el proyecto localmente.
 - Tener una base de datos en MongoDB Atlas.
 
+#### Instalación y configuración
 
-#### Instalación:
 - Clonar el repositorio.
-- Ejecutar el comando npm install.
-- Deberas tenes una base de datos en MongoDB.
+- Ejecutar el comando `npm install`.
+- Configurar una base de datos en MongoDB Atlas.
 
--Configurar las variables de entorno en un archivo .env:
+Crear un archivo `.env` y configurar las siguientes variables de entorno:
 
+```env
 USER_MONGO=
-
 PASSWORD_MONGO=
-
 PORT=
-
 SECRET=
+```
 
-#### Agradecimientos:
-Muchas gracias a todo el equipo de Plataforma 5, al profe Gerardo Burgos y a todos mis compañeros de la comision Octubre-tarde (2023) por participar de las clases.
+#### Agradecimientos
+
+Muchas gracias a todo el equipo de Plataforma 5, al profesor Gerardo Burgos y a todos mis compañeros de la comisión Octubre-tarde (2023) por participar de las clases.
 
 ##### Autor: Pablo M. González. 👩‍💻
 
-------------
+---
 
-## Final project - Your favorite musical band - Platform 5 - Fullstack Introductory Course. 🎸🎶🎧
+## Final Project - Your Favorite Musical Band - Platform 5 - Fullstack Introductory Course. 🎸🎶🎧
+
 ![logo-p5](https://i.imgur.com/zuBSE5n.jpg)
 
-#### Description:
-The project is based on one of my favorite bands, called Audioslave.
-The ultimate goal is that any user can register, who can edit the band's albums and songs. As well as being able to add new elements, also the possibility of streaming some songs or the possibility of linking them to a video on YouTube.
+### 🛠️ Technologies Used
 
-##### https://audioslave-fanpage-p5.onrender.com/ (link to deployment)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-#### Main features:
-Users can register to have their own personal account.
-They have the ability to add, update and delete band albums.
-In turn, they can add songs with their respective videos, edit and delete them.
-You can buy tickets for upcoming recitals. (fictional)
+#### Description
 
-1. Go to my [repository](http://https://github.com/pablomg-dev/plataforma-disco-music "repository").
-2. Click on the button that says fork.
-3. Then on the green button: `<> Code`.
-4. Copy the URL that appears there.
-5. Open your terminal and enter the `git clone <url>` command.
-6. Go to the project folder and open it from your IDE.
-7. Ready!
+The project is based on one of my favorite bands, Audioslave.
 
-#### Requirements to implement the application:
-- Have Node.js to run the project locally.
-- Have a database in MongoDB.
+The goal is to allow users to register and manage the band's albums and songs. They can also add new content, stream some songs, or access YouTube videos.
 
-#### Deployment
+##### [View deployed application](https://audioslave-fanpage-p5.onrender.com/)
 
-Clone the repository.
-Run the npm install command.
-You must have a database in MongoDB.
+#### Main Features
 
--Set environment variables in a .env file:
+- Users can register and have their own personal accounts.
+- They can add, update, and delete albums.
+- They can add songs with their respective videos, edit them, and delete them.
+- They can buy tickets for upcoming concerts (fictional functionality).
 
+#### How to install the project
+
+1. Go to my [GitHub repository](https://github.com/pablomg-dev/plataforma-disco-music).
+2. Click the **Fork** button.
+3. Then click the green `<> Code` button.
+4. Copy the URL displayed.
+5. Open your terminal and run `git clone <url>`.
+6. Navigate to the project folder and open it in your IDE.
+7. You're ready to go!
+
+#### Requirements
+
+- Node.js installed to run the project locally.
+- A MongoDB Atlas database.
+
+#### Installation and Configuration
+
+- Clone the repository.
+- Run `npm install`.
+- Set up a database in MongoDB Atlas.
+
+Create a `.env` file and configure the following environment variables:
+
+```env
 USER_MONGO=
-
 PASSWORD_MONGO=
-
 PORT=
-
 SECRET=
+```
 
-#### Agradecimientos:
-Thank you very much to the entire Platform 5 team, to teacher Gerardo Burgo and to all my colleagues from the October-afternoon commission (2023) for participating in the classes.
+#### Acknowledgements
+
+Many thanks to the entire Platform 5 team, teacher Gerardo Burgos, and all my classmates from the October-afternoon (2023) cohort for being part of this learning experience.
 
 ##### Author: Pablo M. González. 👩‍💻
-=======
